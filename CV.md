@@ -21,7 +21,7 @@ University of Nevada, Reno – School of Community Health Sciences
 
 **Statistical methods:** Descriptive statistics and Table 1; parametric and non-parametric tests (t-test, ANOVA, Mann–Whitney, Kruskal–Wallis, χ², Spearman) with multiple-testing correction; logistic regression; survival analysis (Kaplan–Meier, log-rank, RMST, Cox PH incl. Schoenfeld diagnostics and stratified models); diagnostic accuracy (ROC/AUC, DeLong, Youden); epidemic curves and spatial mapping (sf); RNA-seq differential expression (DESeq2); variant QC and annotation (VariantAnnotation, PolyPhen-2)
 
-**Databases used:** EpiTrax, ESSENCE, CTEDSS, NBS, All of Us (OMOP CDM), MarketScan, SEER, Epic Cosmos
+**Databases used:** EpiTrax, ESSENCE, CTEDSS, NBS, All of Us (OMOP CDM), MarketScan, SEER, Epic Cosmos (Epic Cosmos SuperUser Badge, 2026)
 
 **Administration:** Data Presentation, Journal Writing, Report Writing, Data Management, Public Health Surveillance, Communication, Training, Facilitation, Stakeholder Engagement, Consultation, Data Visualization, Peer-Reviewing
 
@@ -62,13 +62,17 @@ Nevada Army National Guard · Stead, NV
 
 :::: {.entries}
 
+**Course:** Introduction to R: A Hands-on Workshop (Part 2)\
+**Location:** Yale University\
+**Dates:** 12/4/2026
+
+**Course:** Introduction to R: A Hands-on Workshop (Part 1)\
+**Location:** Yale University\
+**Dates:** 11/20/2026
+
 **Course:** Analyzing Research Data with Claude Code\
 **Location:** Yale University\
 **Dates:** 11/16/2026
-
-**Course:** CWML-R-Hands-on-Workshop-Series: Intro to R Programming\
-**Location:** Yale University\
-**Dates:** 11/13/2026
 
 **Course:** Getting Started With Claude\
 **Location:** Yale University\
@@ -229,6 +233,7 @@ Nevada Army National Guard · Stead, NV
 
 ## Peer-Review Activities
 
+- [2026]{.yr} **BMC Public Health** — *Impact of the COVID-19 pandemic on hepatitis C testing and diagnosis*
 - [2026]{.yr} **BMC Infectious Diseases** — *Using machine learning algorithms to increase testing of BBVs in primary care settings*
 - [2025]{.yr} **BMC Infectious Diseases** — *Determinants of HCV treatment completion among newly infected Los Angeles County residents*
 - [2025]{.yr} **Harm Reduction Journal** — *Retrospective study on HCV care among people with HIV who inject drugs*
@@ -250,6 +255,7 @@ Nevada Army National Guard · Stead, NV
 
 ## Professional Groups & Committees
 
+- [2026–present]{.yr} A.I. Rounds (AIR) special interest group, Cushing/Whitney Medical Library [Co-chair]{.role}
 - [2026]{.yr} NV Statewide Respiratory Epi Group[ ]{.private-item}
 - [2026]{.yr} CSTE Viral Hepatitis Subcommittee
 - [2023–present]{.yr} NSSP CoP: SPHERR Subcommittee
